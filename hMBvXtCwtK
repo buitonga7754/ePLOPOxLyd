@@ -1,0 +1,13 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+shapes = ['circle', 'square', 'triangle', 'rectangle']
+numbers = [1, 2, 3, 4, 5]
+
+selected_color = random.choice(colors)
+selected_shape = random.choice(shapes)
+selected_number = random.choice(numbers)
+
+print(f'The randomly selected item is a {selected_color} {selected_shape} with {selected_number} sides.')
+```
